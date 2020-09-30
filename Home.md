@@ -1,7 +1,14 @@
 Informazioni di servizio:
 Capo Progetto: Erba Lorenzo
+
+
 Vice: Cacciarino Matteo
+
+
+
 Sviluppatore: Cacciarino Matteo, Ballerini Nicholas, Erba Lorenzo
+
+
 
 Descrizione dell'idea:
 Prendendo ispirazione dalle nostre passioni e da relative fonti, l'idea del gruppo è quella di realizzare un sito web per la creazione guidata o manuale per buildare un pc custom. Il sito comprenderà una wiki, una sezione delle offerte, un'altra sezione per quanto riguarda le build consigliate in funzione del budget, una sezione delle novità (OPZIONALE), una sezione per la realizzazione guidata per principianti e per esperti, un applicazione per android (OPZIONALE). 
