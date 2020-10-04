@@ -18,3 +18,11 @@ Infine vi sarà la possibilità di stampare la build oppure inviare un pdf alla 
 
 
 Si è consapevoli della presenza di molteplici siti che offrono tale servizio, ma molti di quest'ultimi sono in lingua inglese. Infatti uno dei tanti obbiettivi è quello di far conoscere anche in Italia il mondo del "Pc Master Race" e invitare persone di ogni età a costruirsi un pc customizzato.
+
+Siti:
+* https://www.pcspecialist.it/pc-personalizzato/
+* https://www.assemblarepconline.it/configurazione/assemblare-pc-gaming/
+* https://www.ankermann.com/it/configuratore-pc.htm
+* https://syspack.com/configuratore.php
+
+
