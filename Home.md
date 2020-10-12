@@ -36,5 +36,8 @@ Il sito comprenderà:
 -Budget:
 * Per lo sviluppo di questo prodotto non è richiesto nessun tipo di budget.
 
+-Prodotto Finale:
+* Il prodotto finale consiste in un sito web per la realizzazione di una configurazione di pc custom tramite una guida per esperti e una guida per principianti.
+* Il sito web contiene una sezione contenente le offerte Amazon e le build consigliate.
 
 Si è consapevoli della presenza di molteplici siti che offrono tale servizio, ma molti di quest'ultimi sono in lingua inglese. Infatti uno dei tanti obbiettivi è quello di far conoscere anche in Italia il mondo del "Pc Master Race" e invitare persone di ogni età a costruirsi un pc customizzato.
