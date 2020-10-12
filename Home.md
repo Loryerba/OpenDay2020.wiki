@@ -6,7 +6,7 @@ Vice: Cacciarino Matteo
 
 
 
-Sviluppatore: Cacciarino Matteo, Ballerini Nicholas, Erba Lorenzo
+Sviluppatori: Cacciarino Matteo, Ballerini Nicholas, Erba Lorenzo
 
 
 -Descrizione dell'idea:
@@ -21,6 +21,9 @@ Il sito comprenderà:
 * Una sezione delle novità (OPZIONALE) 
 * Un applicazione per android (OPZIONALE). 
 *Infine vi sarà la possibilità di stampare la build oppure inviare un pdf alla mail specificata dall'utente.
+
+-Pianificazione:
+*La pianificazione verrà gestita tramite la piattaforma Trello
 
 -Software necessario:
 *Linguaggi HTML, JAVASCRIPT e CSS.
