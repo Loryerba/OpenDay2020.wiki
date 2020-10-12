@@ -13,7 +13,7 @@ Sviluppatori:
 -Descrizione dell'idea:
 * Prendendo ispirazione dalle nostre passioni e da relative fonti, l'idea del gruppo è quella di realizzare un sito web per la creazione guidata o manuale per buildare un pc custom. 
 
--Punti salienti:
+-Scopo del progetto:
 Il sito comprenderà:
 *  Una wiki
 * Una sezione delle offerte
@@ -22,6 +22,7 @@ Il sito comprenderà:
 * Una sezione delle novità (OPZIONALE) 
 * Un applicazione per android (OPZIONALE). 
 *Infine vi sarà la possibilità di stampare la build oppure inviare un pdf alla mail specificata dall'utente.
+Il prodotto finale ha come utenza di destinazione sia utenti inesperti che utenti più avvantaggiati nell'utilizzo d'Internet, in quanto il sito comprende sia una sezione per inesperti sia per esperti.
 
 -Pianificazione:
 * La pianificazione verrà gestita tramite la piattaforma Trello
