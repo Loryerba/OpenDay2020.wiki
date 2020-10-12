@@ -6,11 +6,12 @@ Vice: Cacciarino Matteo
 
 
 
-Sviluppatori: Cacciarino Matteo, Ballerini Nicholas, Erba Lorenzo
+Sviluppatori: 
+* Cacciarino Matteo, Ballerini Nicholas, Erba Lorenzo
 
 
 -Descrizione dell'idea:
-Prendendo ispirazione dalle nostre passioni e da relative fonti, l'idea del gruppo è quella di realizzare un sito web per la creazione guidata o manuale per buildare un pc custom. 
+* Prendendo ispirazione dalle nostre passioni e da relative fonti, l'idea del gruppo è quella di realizzare un sito web per la creazione guidata o manuale per buildare un pc custom. 
 
 -Punti salienti:
 Il sito comprenderà:
@@ -23,17 +24,17 @@ Il sito comprenderà:
 *Infine vi sarà la possibilità di stampare la build oppure inviare un pdf alla mail specificata dall'utente.
 
 -Pianificazione:
-*La pianificazione verrà gestita tramite la piattaforma Trello
+* La pianificazione verrà gestita tramite la piattaforma Trello
 
 -Software necessario:
-*Linguaggi HTML, JAVASCRIPT e CSS.
-*Ambiente di sviluppo: VisualStudio Code
+* Linguaggi HTML, JAVASCRIPT e CSS.
+* Ambiente di sviluppo: VisualStudio Code
 
 -Tempi: 
-*Scadenza: 12 Dicembre 2020
+* Scadenza: 12 Dicembre 2020
 
 -Budget:
-*Per lo sviluppo di questo prodotto non è richiesto nessun tipo di budget.
+* Per lo sviluppo di questo prodotto non è richiesto nessun tipo di budget.
 
 
 Si è consapevoli della presenza di molteplici siti che offrono tale servizio, ma molti di quest'ultimi sono in lingua inglese. Infatti uno dei tanti obbiettivi è quello di far conoscere anche in Italia il mondo del "Pc Master Race" e invitare persone di ogni età a costruirsi un pc customizzato.
