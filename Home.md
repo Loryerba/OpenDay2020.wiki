@@ -9,6 +9,20 @@ Vice: Cacciarino Matteo
 Sviluppatori: 
 * Cacciarino Matteo, Ballerini Nicholas, Erba Lorenzo
 
+Realizzazione documentazione:
+* Cacciarino Matteo
+* Erba Lorenzo
+
+Realizzazione interfaccia grafica:
+* Ballerini Nicholas
+* Erba Lorenzo
+* Cacciarino Matteo
+
+Realizzazione foglio di calcolo:
+* Ballerini Nicholas
+* Erba Lorenzo
+* Cacciarino Matteo
+
 
 -Descrizione dell'idea:
 * Prendendo ispirazione dalle nostre passioni e da relative fonti, l'idea del gruppo è quella di realizzare un sito web per la creazione guidata o manuale per buildare un pc custom. 
