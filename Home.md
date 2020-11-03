@@ -13,12 +13,12 @@ Realizzazione documentazione:
 * Cacciarino Matteo
 * Erba Lorenzo
 
-Realizzazione interfaccia grafica:
+Realizzazione interfaccia grafica (Front-End):
 * Ballerini Nicholas
 * Erba Lorenzo
 * Cacciarino Matteo
 
-Realizzazione foglio di calcolo:
+Realizzazione foglio di calcolo (Back-End):
 * Ballerini Nicholas
 * Erba Lorenzo
 * Cacciarino Matteo
