@@ -58,4 +58,3 @@ Il prodotto finale ha come utenza di destinazione sia utenti inesperti che utent
 Si è consapevoli della presenza di molteplici siti che offrono tale servizio, ma molti di quest'ultimi sono in lingua inglese. Infatti uno dei tanti obbiettivi è quello di far conoscere anche in Italia il mondo del "Pc Master Race" e invitare persone di ogni età a costruirsi un pc customizzato.
 
 
-[ss](https://github.com/Loryerba/OpenDay2020/tree/Codice)
