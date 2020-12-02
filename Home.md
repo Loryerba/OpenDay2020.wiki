@@ -28,11 +28,10 @@ Scopo del progetto:
 Il sito comprenderà:
 *  Una wiki
 * Una sezione delle offerte
-* Un'altra sezione per quanto riguarda le build consigliate in funzione del budget
-* Una sezione per la realizzazione guidata per principianti e per esperti
-* Una sezione delle novità (OPZIONALE) 
-* Un applicazione per android (OPZIONALE). 
-*Infine vi sarà la possibilità di stampare la build oppure inviare un pdf alla mail specificata dall'utente.
+* Un'altra sezione per quanto riguarda le configurazioni consigliate in funzione del budget
+* Una sezione per il configuratore base 
+* Una sezione per il configuratore avanzato
+*Infine vi sarà la possibilità di scaricare in formato pdf la configurazione scelta dall'utente.
 Il prodotto finale ha come utenza di destinazione sia utenti inesperti che utenti più avvantaggiati nell'utilizzo d'Internet, in quanto il sito comprende sia una sezione per inesperti sia per esperti.
 
 Pianificazione:
