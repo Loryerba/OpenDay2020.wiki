@@ -30,7 +30,7 @@ Il sito web è composto da 6 pagine:
 
 ---
 
-Pianificazione:
+## Pianificazione:
 ___
 
 
