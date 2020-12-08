@@ -45,7 +45,7 @@ Il sito web è composto da 6 pagine:
 
 Attività necessarie per la realizzazione del sito web:
 1. Programmazione del front-end
-* * Programmazione HomePage
+  * Programmazione HomePage
 
 
 
