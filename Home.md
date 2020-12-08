@@ -1,6 +1,6 @@
 # **PROGETTO SITO WEB OPEN-DAY 2020**
 
-### Ruoli assunti dai partecipanti del gruppo:
+## Ruoli assunti dai partecipanti del gruppo:
 
 Capo Progetto, analista, programmatore: **Erba Lorenzo**
 
@@ -10,7 +10,7 @@ Analista, programmatore: **Ballerini Nicholas**
 
 ---
 
-### Il nostro progetto:
+## Il nostro progetto:
 
 Il sito web è composto da 6 pagine:
 
@@ -23,7 +23,7 @@ Il sito web è composto da 6 pagine:
 
 ---
 
-### Scopo del progetto:
+## Scopo del progetto:
 * Fornire un'infarinatura generale riguardo al mondo dei computer e dei componenti hardware.
 * Consentire la configurazione di un pc custom, scegliendo ogni suo componente.
 * Permettere di realizzare uno pseudo-preventivo della propria configurazione, prelevando i prezzi dal sito di [Amazon](https://www.amazon.it/ref=nav_logo)
@@ -31,7 +31,6 @@ Il sito web è composto da 6 pagine:
 ---
 
 ## Pianificazione:
-___
 
 
 Software necessario:
