@@ -44,9 +44,20 @@ Il sito web è composto da 6 pagine:
 * Word => Realizzazione della documentazione
 
 Attività necessarie per la realizzazione del sito web:
-1. Programmazione del front-end
-     * Programmazione HomePage
-
+1. Programmazione front-end
+     * Interfaccia HomePage
+     * Interfaccia Wiki
+     * Interfaccia Configurazioni Consigliate
+     * Interfaccia Configuratore Base
+     * Interfaccia Configuratore Avanzato
+     * Interfaccia Periferiche
+2. Programmazione back-end
+     * Scripting JavaScript HomePage
+     * Scripting JavaScript Wiki
+     * Scripting JavaScript Configurazioni Consigliate
+     * Scripting JavaScript Configuratore Base
+     * Scripting JavaScript Configuratore Avanzato
+     * Scripting JavaScript Periferiche
 
 
 Tempi: 
