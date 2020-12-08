@@ -70,13 +70,13 @@ Il sito web è composto da 6 pagine:
 * Front End: Inizio(19/10/2020), Fine (06/11/2020)
 * Back End: Inizio(09/11/2020), Fine (30/11/2020)
 * Testing & Debug: Inizio(01/12/2020), Fine (10/12/2020)
-
+---
 ### Scadenza:
 Venerdi 11 Dicembre 2020
-
+---
 ### Budget:
 * Per lo sviluppo di questo prodotto non è richiesto nessun tipo di budget.
-
+---
 ### Note:
 > Si è consapevoli della presenza di molteplici siti che offrono tale servizio, ma molti di quest'ultimi sono in lingua inglese. Infatti uno dei tanti obbiettivi è quello di far conoscere anche in Italia il mondo del "Pc Master Race" e invitare persone di ogni età a costruirsi un pc customizzato.
 
