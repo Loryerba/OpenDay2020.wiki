@@ -1,6 +1,6 @@
-## **PROGETTO SITO WEB OPEN-DAY 2020**
+# **PROGETTO SITO WEB OPEN-DAY 2020**
 
-Ruoli assunti dai partecipanti del gruppo:
+### Ruoli assunti dai partecipanti del gruppo:
 
 Capo Progetto, analista, programmatore: **Erba Lorenzo**
 
@@ -8,11 +8,15 @@ Vice, analista, programmatore: **Cacciarino Matteo**
 
 Analista, programmatore: **Ballerini Nicholas**
 
-Il nostro progetto:
+### Il nostro progetto:
 
 consiste nella realizzazione di un sito web che permette di realizzare la configurazione del proprio computer selezionando, a proprio piacere ed esigenza, ogni componente.
  
 Il sito web è composto da 6 pagine:
+
+1. HomePage
+i. News del giorno
+ ii. Promozioni della settimana
 
 
 Descrizione dell'idea:
