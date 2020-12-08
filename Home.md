@@ -15,8 +15,11 @@ consiste nella realizzazione di un sito web che permette di realizzare la config
 Il sito web è composto da 6 pagine:
 
 1. HomePage
-i. News del giorno
- ii. Promozioni della settimana
+2. Wiki
+3. Configurazioni Consigliate
+4. Configuratore Base
+5. Configuratore Esperti
+6. Periferiche
 
 
 Descrizione dell'idea:
