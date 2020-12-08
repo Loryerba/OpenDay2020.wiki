@@ -12,8 +12,6 @@ Analista, programmatore: **Ballerini Nicholas**
 
 ### Il nostro progetto:
 
-consiste nella realizzazione di un sito web che permette di realizzare la configurazione del proprio computer selezionando, a proprio piacere ed esigenza, ogni componente.
- 
 Il sito web è composto da 6 pagine:
 
 1. HomePage
@@ -26,7 +24,9 @@ Il sito web è composto da 6 pagine:
 ---
 
 ### Scopo del progetto:
-* Prendendo ispirazione dalle nostre passioni e da relative fonti, l'idea del gruppo è quella di realizzare un sito web per la creazione guidata o manuale per buildare un pc custom. 
+  I. Fornire un'infarinatura generale riguardo al mondo dei computer e dei componenti hardware.
+ II. Consentire la configurazione di un pc custom, scegliendo ogni suo componente.
+III. Permettere di realizzare uno pseudo-preventivo della propria configurazione, prelevando i prezzi dal sito <a href="www.amazon.it"> Amazon 
 
 Scopo del progetto:
 Il sito comprenderà:
