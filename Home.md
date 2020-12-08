@@ -32,6 +32,11 @@ Il sito web è composto da 6 pagine:
 
 ## Pianificazione:
 
+Linguaggi utilizzati per lo sviluppo del progetto
+* HTML
+* CSS
+* JavaScript
+* JQuery
 
 Software necessario:
 * Linguaggi HTML, JAVASCRIPT e CSS.
