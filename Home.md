@@ -8,22 +8,10 @@ Vice, analista, programmatore: **Cacciarino Matteo**
 
 Analista, programmatore: **Ballerini Nicholas**
 
-Sviluppatori: 
-* Cacciarino Matteo, Ballerini Nicholas, Erba Lorenzo
+Il nostro progetto:
 
-Realizzazione documentazione:
-* Cacciarino Matteo
-* Erba Lorenzo
-
-Realizzazione interfaccia grafica (Front-End):
-* Ballerini Nicholas
-* Erba Lorenzo
-* Cacciarino Matteo
-
-Realizzazione foglio di calcolo (Back-End):
-* Ballerini Nicholas
-* Erba Lorenzo
-* Cacciarino Matteo
+consiste in un sito web che permette di realizzare la configurazione del proprio computer selezionando, a proprio piacere ed esigenza, ogni componente. 
+La realizzazione di questo progetto richiede l'utilizzo dei linguaggi di scripting, JavaScript, e di markup, Html e Css 
 
 
 Descrizione dell'idea:
