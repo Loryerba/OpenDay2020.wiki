@@ -28,18 +28,11 @@ Il sito web è composto da 6 pagine:
 * Consentire la configurazione di un pc custom, scegliendo ogni suo componente.
 * Permettere di realizzare uno pseudo-preventivo della propria configurazione, prelevando i prezzi dal sito di [Amazon](https://www.amazon.it/ref=nav_logo)
 
-Scopo del progetto:
-Il sito comprenderà:
-*  Una wiki
-* Una sezione delle offerte
-* Un'altra sezione per quanto riguarda le configurazioni consigliate in funzione del budget
-* Una sezione per il configuratore base 
-* Una sezione per il configuratore avanzato
-*Infine vi sarà la possibilità di scaricare in formato pdf la configurazione scelta dall'utente.
-Il prodotto finale ha come utenza di destinazione sia utenti inesperti che utenti più avvantaggiati nell'utilizzo d'Internet, in quanto il sito comprende sia una sezione per inesperti sia per esperti.
+---
 
 Pianificazione:
-* La pianificazione verrà gestita tramite la piattaforma Trello
+___
+
 
 Software necessario:
 * Linguaggi HTML, JAVASCRIPT e CSS.
