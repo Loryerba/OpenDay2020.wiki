@@ -32,15 +32,22 @@ Il sito web è composto da 6 pagine:
 
 ## Pianificazione:
 
-Linguaggi utilizzati per lo sviluppo del progetto
+### Linguaggi utilizzati per lo sviluppo del progetto
 * HTML
 * CSS
 * JavaScript
 * JQuery
 
-Software necessario:
-* Linguaggi HTML, JAVASCRIPT e CSS.
-* Ambiente di sviluppo: VisualStudio Code
+### Ambiente di sviluppo e supporto hosting:
+* NetBeans IDE 12.1 => Programmazione Web
+* Altervista.org => Hosting spazio server
+* Word => Realizzazione della documentazione
+
+Attività necessarie per la realizzazione del sito web:
+1. Programmazione del front-end
+* * Programmazione HomePage
+
+
 
 Tempi: 
 * Scadenza: 12 Dicembre 2020
