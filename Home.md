@@ -63,68 +63,21 @@ Il sito web è composto da 6 pagine:
 
 ---
 
-Milestones e tempistiche:
+### Milestones e tempistiche:
 
-1.  Sito WEB
-1.1 Organizzazione delle idee
-1.1.1 Aggiornare Wiki su gitHub
-1.1.2 Organizzare idee del gruppo
-1.1.3 Realizzazione di un documento post-organizzazione
-1.2 Realizzazione documentazione
-1.2.1 Documento dei Requisiti
-1.2.2 Documento casi d'uso
-1.3 Front End
-1.3.1 GUI HomePage
-1.3.2 GUI Configurazioni Consigliate
-1.3.3 GUI Wiki
-1.3.4 GUI Configuratore principianti
-1.3.5 GUI Configuratore esperti
-1.3.6 GUI Periferiche
-1.4 Back End
-1.4.1 JS HomePage
-1.4.2 JS Configurazioni Consigliate
-1.4.3 JS Wiki
-1.4.4 JS Configuratore principianti
-1.4.5 JS Configuratore esperti
-1.4.6 JS Periferiche
-1.5 Testing & Debug
-1.5 Controllo, Debug e eventuale correzione
-1.  Sito WEB
-1.1 Organizzazione delle idee
-1.1.1 Aggiornare Wiki su gitHub
-1.1.2 Organizzare idee del gruppo
-1.1.3 Realizzazione di un documento post-organizzazione
-1.2 Realizzazione documentazione
-1.2.1 Documento dei Requisiti
-1.2.2 Documento casi d'uso
-1.3 Front End
-1.3.1 GUI HomePage
-1.3.2 GUI Configurazioni Consigliate
-1.3.3 GUI Wiki
-1.3.4 GUI Configuratore principianti
-1.3.5 GUI Configuratore esperti
-1.3.6 GUI Periferiche
-1.4 Back End
-1.4.1 JS HomePage
-1.4.2 JS Configurazioni Consigliate
-1.4.3 JS Wiki
-1.4.4 JS Configuratore principianti
-1.4.5 JS Configuratore esperti
-1.4.6 JS Periferiche
-1.5 Testing & Debug
-1.5 Controllo, Debug e eventuale correzione
+* Organizzazione delle idee: Inizio(05/10/2020), Fine (09/10/2020)
+* Realizzazione documentazione: Inizio(12/10/2020), Fine (16/10/2020)
+* Front End: Inizio(19/10/2020), Fine (06/11/2020)
+* Back End: Inizio(09/11/2020), Fine (30/11/2020)
+* Testing & Debug: Inizio(01/12/2020), Fine (10/12/2020)
 
+### Scadenza:
+Venerdi 11 Dicembre 2020
 
-Tempi: 
-* Scadenza: 12 Dicembre 2020
-
-Budget:
+### Budget:
 * Per lo sviluppo di questo prodotto non è richiesto nessun tipo di budget.
 
-Prodotto Finale:
-* Il prodotto finale consiste in un sito web per la realizzazione di una configurazione di pc custom tramite una guida per esperti e una guida per principianti.
-* Il sito web contiene una sezione contenente le offerte Amazon e le build consigliate.
-
-Si è consapevoli della presenza di molteplici siti che offrono tale servizio, ma molti di quest'ultimi sono in lingua inglese. Infatti uno dei tanti obbiettivi è quello di far conoscere anche in Italia il mondo del "Pc Master Race" e invitare persone di ogni età a costruirsi un pc customizzato.
+### Note:
+> Si è consapevoli della presenza di molteplici siti che offrono tale servizio, ma molti di quest'ultimi sono in lingua inglese. Infatti uno dei tanti obbiettivi è quello di far conoscere anche in Italia il mondo del "Pc Master Race" e invitare persone di ogni età a costruirsi un pc customizzato.
 
 
