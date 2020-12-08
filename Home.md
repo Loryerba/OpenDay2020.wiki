@@ -44,6 +44,7 @@ Il sito web è composto da 6 pagine:
 * Word => Realizzazione della documentazione
 * Microsoft Project => Realizzazione della timeline e milestones 
 
+---
 ### Attività necessarie per la realizzazione del sito web:
 1. Programmazione front-end
      * Interfaccia HomePage
@@ -59,6 +60,8 @@ Il sito web è composto da 6 pagine:
      * Scripting JavaScript Configuratore Base
      * Scripting JavaScript Configuratore Avanzato
      * Scripting JavaScript Periferiche
+
+---
 
 Milestones e tempistiche:
 
