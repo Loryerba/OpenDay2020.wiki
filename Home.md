@@ -25,7 +25,7 @@ Il sito web è composto da 6 pagine:
 
 ---
 
-Descrizione dell'idea:
+### Scopo del progetto:
 * Prendendo ispirazione dalle nostre passioni e da relative fonti, l'idea del gruppo è quella di realizzare un sito web per la creazione guidata o manuale per buildare un pc custom. 
 
 Scopo del progetto:
