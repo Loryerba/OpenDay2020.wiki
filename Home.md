@@ -1,4 +1,4 @@
-**PROGETTO SITO WEB OPEN-DAY 2020**
+## **PROGETTO SITO WEB OPEN-DAY 2020**
 
 Ruoli assunti dai partecipanti del gruppo:
 Capo Progetto, analista, programmatore: **Erba Lorenzo**
