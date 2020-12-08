@@ -42,8 +42,9 @@ Il sito web è composto da 6 pagine:
 * NetBeans IDE 12.1 => Programmazione Web
 * Altervista.org => Hosting spazio server
 * Word => Realizzazione della documentazione
+* Microsoft Project => Realizzazione della timeline e milestones 
 
-Attività necessarie per la realizzazione del sito web:
+### Attività necessarie per la realizzazione del sito web:
 1. Programmazione front-end
      * Interfaccia HomePage
      * Interfaccia Wiki
@@ -58,6 +59,8 @@ Attività necessarie per la realizzazione del sito web:
      * Scripting JavaScript Configuratore Base
      * Scripting JavaScript Configuratore Avanzato
      * Scripting JavaScript Periferiche
+
+Milestones e tempistiche:
 
 
 Tempi: 
