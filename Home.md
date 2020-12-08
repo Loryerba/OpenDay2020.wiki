@@ -37,7 +37,7 @@ Il sito web è composto da 6 pagine:
 * CSS
 * JavaScript
 * JQuery
-
+---
 ### Ambiente di sviluppo e supporto hosting:
 * NetBeans IDE 12.1 => Programmazione Web
 * Altervista.org => Hosting spazio server
