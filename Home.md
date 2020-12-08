@@ -8,6 +8,8 @@ Vice, analista, programmatore: **Cacciarino Matteo**
 
 Analista, programmatore: **Ballerini Nicholas**
 
+------------------------------------------------------------------------------------------------------------------------------------------
+
 ### Il nostro progetto:
 
 consiste nella realizzazione di un sito web che permette di realizzare la configurazione del proprio computer selezionando, a proprio piacere ed esigenza, ogni componente.
