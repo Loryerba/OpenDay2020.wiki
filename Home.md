@@ -65,6 +65,55 @@ Il sito web è composto da 6 pagine:
 
 Milestones e tempistiche:
 
+1.  Sito WEB
+1.1 Organizzazione delle idee
+1.1.1 Aggiornare Wiki su gitHub
+1.1.2 Organizzare idee del gruppo
+1.1.3 Realizzazione di un documento post-organizzazione
+1.2 Realizzazione documentazione
+1.2.1 Documento dei Requisiti
+1.2.2 Documento casi d'uso
+1.3 Front End
+1.3.1 GUI HomePage
+1.3.2 GUI Configurazioni Consigliate
+1.3.3 GUI Wiki
+1.3.4 GUI Configuratore principianti
+1.3.5 GUI Configuratore esperti
+1.3.6 GUI Periferiche
+1.4 Back End
+1.4.1 JS HomePage
+1.4.2 JS Configurazioni Consigliate
+1.4.3 JS Wiki
+1.4.4 JS Configuratore principianti
+1.4.5 JS Configuratore esperti
+1.4.6 JS Periferiche
+1.5 Testing & Debug
+1.5 Controllo, Debug e eventuale correzione
+1.  Sito WEB
+1.1 Organizzazione delle idee
+1.1.1 Aggiornare Wiki su gitHub
+1.1.2 Organizzare idee del gruppo
+1.1.3 Realizzazione di un documento post-organizzazione
+1.2 Realizzazione documentazione
+1.2.1 Documento dei Requisiti
+1.2.2 Documento casi d'uso
+1.3 Front End
+1.3.1 GUI HomePage
+1.3.2 GUI Configurazioni Consigliate
+1.3.3 GUI Wiki
+1.3.4 GUI Configuratore principianti
+1.3.5 GUI Configuratore esperti
+1.3.6 GUI Periferiche
+1.4 Back End
+1.4.1 JS HomePage
+1.4.2 JS Configurazioni Consigliate
+1.4.3 JS Wiki
+1.4.4 JS Configuratore principianti
+1.4.5 JS Configuratore esperti
+1.4.6 JS Periferiche
+1.5 Testing & Debug
+1.5 Controllo, Debug e eventuale correzione
+
 
 Tempi: 
 * Scadenza: 12 Dicembre 2020
