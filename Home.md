@@ -26,7 +26,7 @@ Il sito web è composto da 6 pagine:
 ### Scopo del progetto:
   I. Fornire un'infarinatura generale riguardo al mondo dei computer e dei componenti hardware.
  II. Consentire la configurazione di un pc custom, scegliendo ogni suo componente.
-III. Permettere di realizzare uno pseudo-preventivo della propria configurazione, prelevando i prezzi dal sito <a href="www.amazon.it"> Amazon 
+III. Permettere di realizzare uno pseudo-preventivo della propria configurazione, prelevando i prezzi dal sito di [Amazon](www.amazon.it)
 
 Scopo del progetto:
 Il sito comprenderà:
