@@ -1,7 +1,10 @@
-Informazioni di servizio:
-Capo Progetto: Erba Lorenzo
+**PROGETTO SITO WEB OPEN-DAY 2020**
+Ruoli assunti dai partecipanti del gruppo:
+Capo Progetto, analista, programmatore: **Erba Lorenzo**
 
-Vice: Cacciarino Matteo
+Vice, analista, programmatore: **Cacciarino Matteo**
+
+Analista, programmatore: **Ballerini Nicholas**
 
 Sviluppatori: 
 * Cacciarino Matteo, Ballerini Nicholas, Erba Lorenzo
