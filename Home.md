@@ -10,7 +10,8 @@ Analista, programmatore: **Ballerini Nicholas**
 
 Il nostro progetto:
 
-consiste nella realizzazione di un sito web che permette di realizzare la configurazione del proprio computer selezionando, a proprio piacere ed esigenza, ogni componente. 
+consiste nella realizzazione di un sito web che permette di realizzare la configurazione del proprio computer selezionando, a proprio piacere ed esigenza, ogni componente.
+ 
 Il sito web è composto da 6 pagine:
 
 
